@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.container {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #4203a9, #90bafc);
+  color: #fff;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.calculator {
+  width: 100%;
+  max-width: 600px;
+  text-align: center;
+}
+
+.calculator h1 {
+  font-size: 50px;
+  word-wrap: break-word;
+}
+
+.input-box {
+  margin: 40px 0;
+  padding: 30px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.3);
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.input-box input {
+  flex: 1;
+  min-width: 250px;
+  margin-right: 10px;
+  padding: 14px 20px;
+  border: 0;
+  outline: 0;
+  font-size: 18px;
+  border-radius: 5px;
+  position: relative;
+}
+
+.input-box button {
+  background: #ffff76;
+  border: 0;
+  outline: 0;
+  padding: 15px 30px;
+  border-radius: 5px;
+  font-weight: 500;
+  color: #333;
+  cursor: pointer;
+}
+
+.input-box input::-webkit-calendar-picker-indicator {
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: auto;
+  height: auto;
+  position: absolute;
+  background-position: calc(100% - 10px);
+  background-size: 30px;
+  cursor: pointer;
+}
+
+#result {
+  font-size: 20px;
+  text-align: center;
+}
+
+#result span {
+  color: #ffff76;
+}
+
+@media (max-width: 992px) {
+  .calculator h1 {
+    font-size: 45px;
+  }
+  .input-box {
+    flex-direction: column;
+    padding: 25px;
+  }
+  .input-box input,
+  .input-box button {
+    width: 100%;
+    margin-right: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .calculator h1 {
+    font-size: 38px;
+  }
+  .input-box {
+    width: 100%;
+  }
+  .input-box input {
+    min-width: 100%;
+    font-size: 16px;
+    padding: 12px 15px;
+  }
+  .input-box button {
+    padding: 12px 20px;
+    font-size: 16px;
+  }
+  #result {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 380px) {
+  .calculator h1 {
+    font-size: 30px;
+  }
+  .input-box {
+    padding: 20px;
+  }
+  .input-box input {
+    font-size: 15px;
+  }
+  .input-box button {
+    font-size: 15px;
+    padding: 10px 15px;
+  }
+}
